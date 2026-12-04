@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Digital Wellbeing</string>
+    <string name="notification_listener_label">Digital Wellbeing Notification Counter</string>
+
+    <!-- Navigation & Actions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_previous_day">Previous day</string>
+    <string name="cd_next_day">Next day</string>
+    <string name="cd_set_app_timer">Set app timer</string>
+    <string name="cd_app_icon">App icon</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Digital Wellbeing</string>
+    <string name="today_label">Today</string>
+    <string name="yesterday_label">Yesterday</string>
+    <string name="other_apps_label">Other</string>
+    <string name="view_app_activity_details">View app activity details</string>
+    <string name="unlocks_label">Unlocks</string>
+    <string name="notifications_label">Notifications</string>
+    <string name="profile_disclaimer">This data is from your personal profile and doesn\'t include other profile activities.</string>
+    <string name="ways_to_disconnect">Ways to disconnect</string>
+    <string name="app_timers_title">App timers</string>
+    <string name="no_timers_set">No timers set</string>
+    <string name="one_timer_set">1 timer set</string>
+    <string name="multiple_timers_set">%1$d timers set</string>
+    <string name="bedtime_mode_title">Bedtime mode</string>
+    <string name="focus_mode_title">Focus mode</string>
+    <string name="tap_to_set_up">Tap to set up</string>
+    <string name="reduce_interruptions">Reduce interruptions</string>
+    <string name="manage_notifications_title">Manage notifications</string>
+    <string name="manage_notifications_subtitle">Enable real-time notification counting</string>
+    <string name="notifications_active_subtitle">Counting real device notifications</string>
+
+    <!-- Usage Access Permission -->
+    <string name="usage_access_title">Usage access required</string>
+    <string name="usage_access_description">Allow Digital Wellbeing to read your phone\'s real app screen time, unlocks, and activity history.</string>
+    <string name="grant_usage_access">Allow usage access</string>
+    <string name="refresh_data">Refresh data</string>
+
+    <!-- Activity Details -->
+    <string name="app_activity_details_title">App activity details</string>
+    <string name="metric_screen_time">Screen time</string>
+    <string name="metric_notifications">Notifications received</string>
+    <string name="metric_times_opened">Times opened</string>
+    <string name="less_than_one_minute">Less than 1 minute</string>
+    <string name="no_activity_recorded">No activity recorded for this day</string>
+
+    <!-- App Timer Dialog -->
+    <string name="app_timer_dialog_title">App timer for %1$s</string>
+    <string name="app_timer_dialog_desc">This timer resets at midnight.</string>
+    <string name="hours_label">Hours</string>
+    <string name="minutes_label">Minutes</string>
+    <string name="delete_timer">Delete timer</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="done">Done</string>
+
+    <!-- Overflow Menu -->
+    <string name="menu_manage_usage_access">Usage access settings</string>
+    <string name="menu_notification_access">Notification access</string>
+    <string name="menu_refresh">Refresh now</string>
+
+    <!-- Hidden Settings -->
+    <string name="hidden_settings_title">Usage Calibration</string>
+    <string name="hidden_settings_subtitle">Adjust displayed hours per app for any day</string>
+    <string name="hidden_enable_overrides">Apply custom hours</string>
+    <string name="hidden_reset_all">Reset all</string>
+    <string name="hidden_add_app">Add app or site</string>
+    <string name="hidden_day_counters">Daily Counters</string>
+    <string name="hidden_actual_usage">Actual: %1$s</string>
+    <string name="hidden_custom_usage">Showing: %1$s</string>
+    <string name="hidden_hide_app">Hide</string>
+    <string name="hidden_show_app">Show</string>
+    <string name="hidden_reset_app">Reset to actual</string>
+    <string name="hidden_custom_entry_title">Add app or website</string>
+    <string name="hidden_custom_name_hint">App or domain name (e.g. google.com)</string>
+    <string name="hidden_installed_apps">Installed apps</string>
+    <string name="hidden_custom_site">Custom website / entry</string>
+</resources>

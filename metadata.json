@@ -1,0 +1,6 @@
+{
+  "name": "Digital Wellbeing",
+  "description": "Monitor real Android phone screen time, unlocks, notifications, and app timers with hidden usage calibration settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
